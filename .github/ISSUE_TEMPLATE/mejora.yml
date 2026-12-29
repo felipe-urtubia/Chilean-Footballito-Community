@@ -1,0 +1,37 @@
+name: Proponer una mejora
+description: Comparte una idea para Chilean Footballito.
+title: "[Mejora] "
+body:
+  - type: dropdown
+    id: area
+    attributes:
+      label: ¿Qué parte del juego mejorarías?
+      options:
+        - Fichajes y contratos
+        - Cantera
+        - Tácticas y partidos en 2D
+        - Finanzas
+        - Clubes, torneos y divisiones
+        - Interfaz y accesibilidad
+        - Otra
+    validations:
+      required: true
+  - type: textarea
+    id: necesidad
+    attributes:
+      label: ¿En qué momento te haría falta esta mejora?
+      placeholder: "Al negociar un préstamo me cuesta saber cuánto presupuesto me quedará."
+    validations:
+      required: true
+  - type: textarea
+    id: propuesta
+    attributes:
+      label: ¿Cómo te gustaría que funcionara?
+      placeholder: "Mostrar el presupuesto restante antes de confirmar la oferta."
+    validations:
+      required: true
+  - type: textarea
+    id: ejemplo
+    attributes:
+      label: Ejemplo o boceto opcional
+      description: Puedes añadir un ejemplo de tu partida. Recuerda que será público.
