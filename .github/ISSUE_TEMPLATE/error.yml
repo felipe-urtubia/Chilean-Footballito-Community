@@ -1,0 +1,51 @@
+name: Reportar un error
+description: Cuéntanos qué pasó y cómo podemos repetirlo.
+title: "[Error] "
+body:
+  - type: markdown
+    attributes:
+      value: "Este reporte será público. Oculta datos personales y evita adjuntar partidas completas."
+  - type: input
+    id: version
+    attributes:
+      label: Versión del juego
+      placeholder: "Indica la versión o la fecha de descarga si la desconoces."
+    validations:
+      required: true
+  - type: dropdown
+    id: sistema
+    attributes:
+      label: Sistema operativo
+      options:
+        - Windows
+        - Linux
+        - Otro
+    validations:
+      required: true
+  - type: input
+    id: partida
+    attributes:
+      label: Club, división y fecha dentro del juego
+      placeholder: "Cobreloa, Primera B, segunda temporada"
+  - type: textarea
+    id: pasos
+    attributes:
+      label: ¿Qué hiciste antes de que ocurriera?
+      placeholder: |
+        1. Abrí el mercado de fichajes.
+        2. Solicité un préstamo.
+        3. Cancelé la oferta.
+    validations:
+      required: true
+  - type: textarea
+    id: resultado
+    attributes:
+      label: ¿Qué pasó y qué esperabas que ocurriera?
+      description: Incluye el mensaje de error si apareció y cuéntanos si vuelve a pasar.
+    validations:
+      required: true
+  - type: textarea
+    id: evidencia
+    attributes:
+      label: Capturas o detalles adicionales
+      description: Puedes adjuntar una captura recortada de la pantalla del juego.
